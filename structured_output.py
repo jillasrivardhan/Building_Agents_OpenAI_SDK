@@ -1,6 +1,4 @@
 import asyncio
-from dataclasses import field
-from xml.parsers.expat import model
 
 from agents.agent import Agent
 from agents.run import Runner
@@ -29,4 +27,3 @@ async def main(query: str):
 
 if __name__ == "__main__":
     asyncio.run(main("tell me about the impact of artificial intelligence on society."))
-    
