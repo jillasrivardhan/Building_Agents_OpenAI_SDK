@@ -1,6 +1,7 @@
 import asyncio
 
 from agents import Agent, Runner
+from agents.extensions.handoff_prompt import RECOMMENDED_PROMPT_PREFIX
 
 history_tutor = Agent(
     name="History tutor",
@@ -16,7 +17,7 @@ math_tutor = Agent(
 
 triage_agent = Agent(
     name="Homework triage",
-    instructions="Route each homework question to the right specialist.",
+    instructions=f" {RECOMMENDED_PROMPT_PREFIX}Route each homework question to the right specialist.",
     handoffs=[history_tutor, math_tutor],
 )
 
